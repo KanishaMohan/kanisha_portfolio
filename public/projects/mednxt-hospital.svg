@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="g2" cx="75%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#07090e"/>
+  <rect width="800" height="450" fill="url(#g2)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Hospital Dashboard Card -->
+  <rect x="410" y="60" width="330" height="200" rx="18" fill="#0f172a" fill-opacity="0.7" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <!-- ECG Pulse Line -->
+  <path d="M435 160H495L515 115L535 195L558 135L575 160H715" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ward Status Pills -->
+  <rect x="435" y="88" width="90" height="10" rx="5" fill="#22d3ee" fill-opacity="0.55"/>
+  <rect x="435" y="212" width="84" height="26" rx="8" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-opacity="0.4"/>
+  <rect x="530" y="212" width="84" height="26" rx="8" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="625" y="212" width="90" height="26" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
+  <!-- Medical Cross Node -->
+  <circle cx="655" cy="330" r="46" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.35"/>
+  <path d="M648 308H662V323H677V337H662V352H648V337H633V323H648V308Z" fill="#10b981" fill-opacity="0.7"/>
+</svg>

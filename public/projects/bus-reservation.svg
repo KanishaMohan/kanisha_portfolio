@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="g4" cx="75%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#07090e"/>
+  <rect width="800" height="450" fill="url(#g4)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Seat Map Grid Card -->
+  <rect x="440" y="65" width="290" height="225" rx="20" fill="#0f172a" fill-opacity="0.75" stroke="#a855f7" stroke-opacity="0.4"/>
+  <!-- Seats -->
+  <g fill-opacity="0.35" stroke-opacity="0.5">
+    <rect x="470" y="95" width="38" height="32" rx="8" fill="#a855f7" stroke="#c084fc"/>
+    <rect x="520" y="95" width="38" height="32" rx="8" fill="#a855f7" stroke="#c084fc"/>
+    <rect x="615" y="95" width="38" height="32" rx="8" fill="#22d3ee" stroke="#22d3ee"/>
+    <rect x="665" y="95" width="38" height="32" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+
+    <rect x="470" y="142" width="38" height="32" rx="8" fill="#22d3ee" stroke="#22d3ee"/>
+    <rect x="520" y="142" width="38" height="32" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="615" y="142" width="38" height="32" rx="8" fill="#a855f7" stroke="#c084fc"/>
+    <rect x="665" y="142" width="38" height="32" rx="8" fill="#a855f7" stroke="#c084fc"/>
+
+    <rect x="470" y="189" width="38" height="32" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="520" y="189" width="38" height="32" rx="8" fill="#22d3ee" stroke="#22d3ee"/>
+    <rect x="615" y="189" width="38" height="32" rx="8" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="665" y="189" width="38" height="32" rx="8" fill="#a855f7" stroke="#c084fc"/>
+  </g>
+  <!-- Route Path -->
+  <path d="M460 335C520 305 600 355 710 315" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <circle cx="460" cy="335" r="6" fill="#a855f7"/>
+  <circle cx="710" cy="315" r="6" fill="#22d3ee"/>
+</svg>

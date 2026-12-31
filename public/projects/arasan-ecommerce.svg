@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="g3" cx="75%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07090e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#07090e"/>
+  <rect width="800" height="450" fill="url(#g3)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Spring Boot Layered API Nodes -->
+  <rect x="440" y="70" width="290" height="58" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <rect x="462" y="93" width="120" height="12" rx="6" fill="#f59e0b" fill-opacity="0.65"/>
+  <rect x="440" y="150" width="290" height="58" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#818cf8" stroke-opacity="0.4"/>
+  <rect x="462" y="173" width="150" height="12" rx="6" fill="#818cf8" fill-opacity="0.6"/>
+  <rect x="440" y="230" width="290" height="58" rx="14" fill="#0f172a" fill-opacity="0.75" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="462" y="253" width="100" height="12" rx="6" fill="#22d3ee" fill-opacity="0.55"/>
+  <!-- Connector Line -->
+  <path d="M585 128V150M585 208V230" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>
